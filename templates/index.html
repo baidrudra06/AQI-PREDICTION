@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AQI Predictor</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+
+<body>
+  <header class="nav">
+    <div class="brand">
+      <span class="logo">🌫️</span>
+      <div>
+        <h2>AQI Predictor</h2>
+        <p>ML-powered Air Quality Forecast</p>
+      </div>
+    </div>
+    <a href="/predictpage" class="btn primary">Live Demo</a>
+  </header>
+
+  <main class="hero">
+    <div class="hero-content">
+      <h1>Predict Air Quality with Machine Prediction</h1>
+      <p>
+        A real-world <b>Flask + Machine Learning</b> project that predicts
+        <b>Air Quality Index (AQI)</b> using sensor and weather data.
+      </p>
+
+      <div class="cta-group">
+        <a href="/predictpage" class="btn primary">Start Prediction</a>
+        <a href="#features" class="btn secondary">How it Works</a>
+      </div>
+
+      <div class="tags">
+        <span>ML Model</span>
+        <span>Flask API</span>
+        <span>Pickle</span>
+        <span>Deployment Ready</span>
+      </div>
+    </div>
+
+    <div class="hero-card glass">
+      <h3 id="features">System Pipeline</h3>
+
+      <div class="pipeline">
+        <div class="step">
+          <h4>📥 Input</h4>
+          <p>Pollutants & weather data</p>
+        </div>
+        <div class="step">
+          <h4>🧠 Model</h4>
+          <p>Pickle ML model</p>
+        </div>
+        <div class="step">
+          <h4>📊 Output</h4>
+          <p>Predicted AQI</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Mini Project • St. Mary’s College • Flask + Scikit-learn</p>
+  </footer>
+</body>
+</html>
